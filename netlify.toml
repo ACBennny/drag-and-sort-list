@@ -1,0 +1,11 @@
+[[redirects]]
+  from = "https://ac-drag-and-sort-list.netlify.app/*"
+  to = "https://drag-sort.abcx.fyi/:splat"
+  status = 301
+  force = true
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "frame-ancestors 'self'"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
