@@ -74,6 +74,15 @@
 
     // FUNCTIONALITIES
 
+        // Update Ranks after dragging
+        function updateRanks()
+        {
+            document.querySelectorAll(".dragElem").forEach((card, i) => 
+            {
+                card.querySelector(".mnr").textContent = `Rank #${(i + 1)}`;
+            });
+        }
+
         // Attaches Listeners to elements responsible for dragging
         function addDragAndSortListEventListeners()
         {
@@ -242,6 +251,7 @@
 
                 document.addEventListener('dragover', updatePreviewPosition);
                 document.addEventListener('dragend', removeCustomDragPreview);
+                updateRanks();
             }
         }
 
